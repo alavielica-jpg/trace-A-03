@@ -1,0 +1,12 @@
+Number of log files: 7
+
+helath requests with 500-599 code: 1
+
+Three most repetitve IPs:
+    163  192.168.3.209
+    153  192.168.1.135
+    126  10.4.21.162
+    
+The busiest hour of the day:   187 15
+
+The number of broken lines(ERR): 2
